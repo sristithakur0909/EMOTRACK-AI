@@ -27,19 +27,19 @@ At the end of a session, the application generates a summary report containing p
 
 ### 1. Welcome Screen
 
-![Welcome Screen](screenshots/01_welcome.png)
+![Welcome Screen](01_welcome.png)
 
 ### 2. Camera Permission and Privacy Consent
 
-![Camera Permission](screenshots/02_camera_consent.png)
+![Camera Permission](02_camera_consent.png)
 
 ### 3. Posture Calibration
 
-![Posture Calibration](screenshots/03_posture_calibration.png)
+![Posture Calibration](03_posture_calibration.png)
 
 ### 4. Live Monitoring Dashboard
 
-![Live Dashboard](screenshots/04_live_dashboard_demo_person.png)
+![Live Dashboard](04_live_dashboard_demo_person.png)
 
 The dashboard displays real time facial landmarks, head orientation, posture measurements and attention related indicators.
 
@@ -47,7 +47,7 @@ The webcam participant shown in this screenshot is fictional and has been used f
 
 ### 5. Session Report
 
-![Session Report](screenshots/05_session_report.png)
+![Session Report](05_session_report.png)
 
 The session report provides a summary of monitoring results, including average posture score, latest posture score, total samples and posture category durations.
 
